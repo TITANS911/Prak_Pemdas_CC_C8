@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISTEDIS - Waste Classification</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-left">
+        <div class="logo">S</div>
+        <div>
+            <h1>SISTEDIS</h1>
+            <p>Sistem Deteksi Sampah Terdistribusi</p>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>Sensor Bau (MQ-135)</h2>
+        <h1 id="gasStatus" class="badge">BERSIH</h1>
+    </div>
+
+    <div class="card">
+        <h2>Sensor Warna Sampah</h2>
+        <div class="bar">
+            <div class="bar-fill" id="colorBar"></div>
+        </div>
+        <p id="colorText" style="font-weight: bold;">R:0 G:0 B:0</p>
+    </div>
+
+    <div class="card">
+        <h2>Identifikasi Sampah</h2>
+        <h1 id="detectedClass" class="badge purple">-</h1>
+    </div>
+
+</div>
+
+<footer>
+    <p>Polling: Real-time | Interval: 500ms</p>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
